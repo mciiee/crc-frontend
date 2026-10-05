@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>crc-frontend</title>
+  </head>
+  <body class="bg-mydark text-mychoco">
+    <div id="form-div" class="mx-10 px-20 border border-solid border-mychoco rounded-md">
+        <form class="flex flex-col">
+          <div class="flex flex-row">
+            <div id="course-code-div">
+              <label for="course-code" class="flex justify-center">
+                <b>Course code:</b>
+              </label>
+              <span class="flex justify-center my-2">
+                <input id="course-code" name="course-code" type="text" placeholder="Enter course code (e.g. MATH 161)" class="not-hover:bg-mygrey hover:bg-mydark border rounded-xl h-10 p-1 mx-10 outline-none">
+              </span>
+            </div>
+            <div>
+              <label for="course-code" class="flex justify-center">
+                Course database file:
+              </label>
+              <div class="flex justify-center my-2">
+                <input id="courses-json-file" name="courses-json-file" type="file" accept="application/json" class="absolute w-[0.1px] h-[0.1px] opacity-0 overflow-hidden z-[-1]">
+                <label for="courses-json-file" class="not-hover:bg-mygrey hover:bg-white border rounded-xl p-1 h-10 w-24">File</label>
+              </div>
+            </div>
+          </div>
+            <span class="flex justify-center">
+              <input id="course-submit" type="submit" value="Calculate" class=" px-2 mt-2 mb-4 p-1 border rounded-xl not-hover:bg-mygrey hover:bg-mydark">
+            </span>
+        </form>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

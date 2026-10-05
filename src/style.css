@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+
+@theme {
+  --color-mychoco: #D2691E;
+  --color-mydark: #161616;
+  --color-mygrey: #222222;
+}
