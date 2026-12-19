@@ -33,6 +33,20 @@
             </span>
         </form>
     </div>
+    <div id="results-div" class="hidden mx-10 mt-4 mb-10 px-20 border border-solid border-mychoco rounded-md">
+      <h2 class="flex justify-center my-2 text-xl"><b id="results-course"></b></h2>
+      <div class="my-2">
+        <b>Prerequisites:</b>
+        <span id="results-prereqs"></span>
+      </div>
+      <div class="my-2">
+        <b>Ways to satisfy the prerequisites:</b>
+        <ul id="results-paths" class="list-none my-2"></ul>
+      </div>
+    </div>
+    <div id="error-div" class="hidden mx-10 mt-4 mb-10 px-20 border border-solid border-red-600 rounded-md">
+      <p id="error-message" class="text-red-600 my-2"></p>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
